@@ -1,0 +1,56 @@
+body{
+    font-family: "ABeeZee", sans-serif;
+    box-sizing: border-box;
+}
+
+header{
+    height: 88px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+}
+
+.input-search{
+    width: 668px;
+    height: 56px;
+    border-radius: 8px;
+    background-color: #F5F5F5;
+    margin-left: 100px;
+    border: none;
+}
+
+.nav-link{
+    display: flex;
+    gap: 32px;
+}
+
+.nav-link a{
+    text-decoration: none;
+    color: #000000;
+    gap: 30px;
+}
+
+.div-icons{
+    gap: 24px;
+}
+
+.div-icons img{
+    width: 20px;
+    height: 22px;
+}
+
+.menu-products{
+    display: flex;
+    gap: 32px;
+}
+
+.menu-products a {
+    text-decoration: none;
+    color: #8B8B8B;
+    font-size: 18px;
+    line-height: 32px;
+    font-weight: 400;
+    display: flex;
+    gap: 50px;
+}

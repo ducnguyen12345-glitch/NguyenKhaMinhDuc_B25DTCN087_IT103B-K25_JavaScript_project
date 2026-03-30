@@ -1,0 +1,55 @@
+body{
+    font-family: "Poppins", sans-serif;
+    text-align: center;
+    background-color: #F8FAFC;
+}
+
+form{
+    margin-top: 160px;
+}
+
+form h1{
+    font-weight: 600;
+    font-size: 52px;
+    line-height: 62px;
+    letter-spacing: -2%;
+    color: #090914;
+
+}
+
+form #content-login{
+    color: #52525B;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 30px;
+
+}
+
+.input-email,
+.input-password{
+    width: 526px;
+    height: 60px;
+    border-radius: 12px;
+    border: 1px solid #CBD5E1;
+}
+
+button{
+    width: 535px;
+    height: 55px;
+    background-color: #2563EB;
+    color: #FFFFFF;
+    border-radius: 9px;
+    border: none;
+}
+
+a{
+    text-decoration: none;
+    color: #2563EB;
+}
+
+.not-account{
+    color: #64748B;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 21px;
+}
